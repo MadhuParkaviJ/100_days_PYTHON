@@ -1,10 +1,9 @@
-a = int(input("Enter first number: "))
-b = int(input("Enter second number: "))
-c = int(input("Enter third number: "))
+numbers = [10, 25, 8, 45, 32]
 
-if a >= b and a >= c:
-    print("Largest number is:", a)
-elif b >= a and b >= c:
-    print("Largest number is:", b)
-else:
-    print("Largest number is:", c)
+largest = numbers[0]
+
+for num in numbers:
+    if num > largest:
+        largest = num
+
+print("Largest number in the list is:", largest)
